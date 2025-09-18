@@ -1,5 +1,3 @@
-// src/utils/chartData.js
-
 export const todayUsageData = {
   labels: ['00:00', '04:00', '08:00', '12:00', '16:00', '20:00', '24:00'],
   datasets: [
@@ -18,12 +16,12 @@ export const weeklyUsageData = {
   labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
   datasets: [
     {
-      label: 'Week 1',
+      label: 'Last Week',
       data: [200, 120, 180, 150, 170, 100, 80],
       backgroundColor: '#1e3a8a',
     },
     {
-      label: 'Week 2',
+      label: 'Current Week',
       data: [130, 110, 190, 160, 180,120, 190],
       backgroundColor: '#f97316',
     },
