@@ -1,0 +1,38 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+}
+
+.admin-panel-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f9fafb;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+.admin-content-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 2rem;
+  margin-top: 64px; /* height of navbar */
+  scroll-behavior: smooth;
+}
+.admin-content-area {
+  margin-top: 64px;
+  padding: 1rem 1.5rem; /* reduced horizontal padding */
+  overflow-y: auto;
+  flex: 1;
+}
+
+.admin-section {
+  padding: 1rem 0; /* reduced vertical padding */
+}
+
+.admin-section h3 {
+  font-size: 1.2rem; /* reduced from 1.5rem */
+  margin-bottom: 0.75rem;
+}

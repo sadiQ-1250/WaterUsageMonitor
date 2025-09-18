@@ -1,0 +1,25 @@
+.card {
+  background-color: #1e293b;
+  padding: 1rem;
+  border-radius: 8px;
+  flex: 1;
+  color: white;
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+}
+.weekly-usage canvas {
+  max-height: 250px;
+}
+.gauge-container {
+  width: 100%;
+  max-width: 100px;
+  margin: 0 auto;
+}
+
+.flow-rate canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}

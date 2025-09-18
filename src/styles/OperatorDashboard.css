@@ -1,0 +1,24 @@
+.operator-dashboard {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.operator-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #059669;
+  margin-bottom: 1rem;
+}
+
+.operator-panel ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.operator-panel li {
+  background-color: #d1fae5;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  font-weight: 500;
+}

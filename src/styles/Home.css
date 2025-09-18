@@ -1,0 +1,66 @@
+.home-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar styling */
+.home-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Centered title */
+.nav-center {
+  flex: 1;
+  text-align: center;
+}
+
+.home-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #38bdf8;
+  margin: 0;
+}
+
+/* Right-aligned buttons */
+.nav-right {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Buttons */
+.signup-button,
+.login-button {
+  background-color: #1610b9;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.signup-button:hover,
+.login-button:hover {
+  background-color: #059669;
+}
+
+/* Content below navbar */
+.home-content {
+  margin-top: 64px;
+  padding: 1rem 2rem;
+}

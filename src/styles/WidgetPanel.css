@@ -1,0 +1,40 @@
+.widget-dropdown {
+  position: absolute;
+  top: 64px;
+  right: 2rem;
+  background-color: #f9fafb;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 999;
+  width: 300px;
+}
+
+/* Horizontal layout for dropdowns and button */
+.widget-form {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.widget-form select,
+.widget-form button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+  background-color: white;
+  min-width: 140px;
+  height: 40px;
+}
+
+/* Optional: Responsive fallback */
+@media (max-width: 600px) {
+  .widget-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

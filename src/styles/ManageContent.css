@@ -1,0 +1,28 @@
+.admin-section {
+  padding: 2rem;
+}
+
+.manage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.manage-card {
+  background-color: #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.manage-card:hover {
+  transform: translateY(-4px);
+}
+
+.manage-card-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}

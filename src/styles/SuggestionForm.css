@@ -1,0 +1,114 @@
+/* Overlay background */
+.form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Glassmorphic form box */
+.form-box {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 340px;
+  color: #f8fafc;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Form title */
+.form-box h4 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+/* Static user info */
+.form-box p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+/* Floating label container */
+.form-box label {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+/* Inputs and textarea */
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border-radius: 8px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.form-box textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Form actions */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+/* Buttons */
+.form-actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Submit button */
+.form-actions button[type="submit"] {
+  background-color: #10b981;
+  color: white;
+}
+
+.form-actions button[type="submit"]:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+/* Cancel button */
+.form-actions button[type="button"] {
+  background-color: #e5e7eb;
+  color: #1e293b;
+}
+
+.form-actions button[type="button"]:hover {
+  background-color: #cbd5e1;
+  transform: scale(1.05);
+}

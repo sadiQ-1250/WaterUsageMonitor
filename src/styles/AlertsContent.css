@@ -1,0 +1,78 @@
+.admin-section {
+  padding: 2rem;
+}
+
+.alerts-section {
+  margin-bottom: 2rem;
+}
+
+.alerts-section h4 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.notification-card {
+  background-color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease;
+}
+
+.notification-card.unread {
+  background-color: #fef3c7;
+}
+
+.notification-card.read {
+  background-color: #f1f5f9;
+}
+
+.notification-card h4 {
+  margin-bottom: 0.5rem;
+}
+
+.notification-card .timestamp {
+  font-size: 0.8rem;
+  color: #475569;
+}
+.resolve-btn {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.resolve-btn:hover {
+  background-color: #059669;
+}
+
+.empty-msg {
+  font-style: italic;
+  color: #64748b;
+}
+.unresolve-btn {
+  margin-top: 1rem;
+  padding: 0.4rem 0.8rem;
+  background-color: #f59e0b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.unresolve-btn:hover {
+  background-color: #d97706;
+}

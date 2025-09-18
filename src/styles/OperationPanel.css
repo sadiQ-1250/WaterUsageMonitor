@@ -1,0 +1,159 @@
+.operator-panel-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Top navbar */
+.operator-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: #1e293b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin-left: 2rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.nav-links li.active {
+  opacity: 1;
+  border-bottom: 2px solid #38bdf8;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.signout-button {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Content area below navbar */
+.operator-content-area {
+  margin-top: 64px;
+  padding: 1rem 2rem;
+  overflow-y: auto;
+  flex: 1;
+  scroll-behavior: smooth;
+}
+
+/* Profile panel */
+.profile-panel {
+  padding: 1rem 0;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background-color: #f1f5f9;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info p {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.profile-info input {
+  display: block;
+  margin-bottom: 0.5rem;
+  padding: 0.4rem;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.profile-info button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.profile-info button:hover {
+  background-color: #059669;
+}
+
+/* Reused styles from original sidebar layout */
+.admin-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.raise-btn {
+  padding: 0.5rem 1rem;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.query-list .query-card {
+  background-color: #f1f5f9;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
